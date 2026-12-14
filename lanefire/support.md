@@ -18,6 +18,10 @@ The Level 1 Pass unlocks bonus claims in **Milestones** as you clear waves. To a
 
 Lanefire saves progress, cards and currency on your device. Restoring purchases does not transfer your save. Deleting the game may erase local progress.
 
+## How do I report an inappropriate ad?
+
+[Report an ad by email](mailto:support@idontmindapp.com?subject=Lanefire%20ad%20report) if an ad was misleading, offensive or unsuitable for the game's age rating. Tell us what was advertised, approximately when you saw it and what concerned you. You do not need to click the ad or send personal details, device identifiers or a screenshot.
+
 ## How can I change privacy choices?
 
 Where privacy options are available, open **Settings** in the game and select **Privacy**. On iOS you can also review tracking permission in the device’s **Settings** under **Privacy & Security**.
