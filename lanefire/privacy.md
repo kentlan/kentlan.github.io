@@ -1,6 +1,6 @@
 # Privacy Policy for Lanefire
 
-Last updated: December 4, 2026
+Last updated: December 14, 2026
 
 This privacy policy governs your use of the mobile game **Lanefire** (Lanefire: Horde Siege) on iOS and Android, developed by Stanislav Zherebchuk.
 
@@ -37,10 +37,24 @@ Optional in-app purchases (such as removing ads or currency bundles) are process
 
 Lanefire is intended for players aged 13 and older. We do not knowingly collect personal information from children under 13.
 
-## 7. Changes
+## 7. How long we keep data and how to delete it
+
+Lanefire keeps game progress on your device. To clear progress, open Settings in the game and hold the reset control. The reset preserves paid access, records of fulfilled transactions and rewards, and the daily claim timer to prevent duplicate payments. Deleting the app removes its local save. Copies in device backups follow your backup settings. Apple and Google maintain their own purchase records. Reinstalling and restoring purchases can recover permanent benefits but cannot recover spent currency or a deleted save.
+
+When you contact support, we receive your email address and the information you include. We use these details to resolve your request. We keep correspondence only as long as needed to handle the request and meet any applicable legal obligations. To request access, correction or deletion, email [support@idontmindapp.com](mailto:support@idontmindapp.com) with “Lanefire privacy” in the subject. We may ask for information needed to locate your records. Please leave out passwords and payment details.
+
+To change consent, open the in-game Privacy option where available. On iOS, you can also withdraw tracking permission in Settings under Privacy & Security, then Tracking. To request deletion of data processed by a service provider, contact us at the address above. Data that we cannot link to you may be impossible to retrieve by email address. Providers retain data according to their published policies and any applicable obligations.
+
+To [report an inappropriate ad](mailto:support@idontmindapp.com?subject=Lanefire%20ad%20report), tell us what you saw, when it appeared and what concerned you. You can also visit [Lanefire Support](https://kentlan.github.io/lanefire/support.html) for help with ads and purchases.
+
+## 8. Protection by service providers
+
+We require service providers that receive personal information from Lanefire to provide protection at least equivalent to that described in this policy and required by the App Store Review Guidelines.
+
+## 9. Changes
 
 This Privacy Policy may be updated from time to time. Any changes will be posted on this page with an updated date.
 
-## 8. Contact Us
+## 10. Contact Us
 
 If you have questions about this Privacy Policy, contact us at [support@idontmindapp.com](mailto:support@idontmindapp.com).
