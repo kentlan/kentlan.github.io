@@ -35,7 +35,7 @@ Lanefire uses **PostHog** (PostHog Inc., data hosted in the EU, Frankfurt) to un
 
 **What is not sent:** your name, email, advertising identifier, precise or approximate location (location from your IP address is switched off), screen recordings, or what you type. Analytics data is never shared with advertisers and is not used to track you across other apps or websites.
 
-**Your choice:** you can turn analytics off at any time with **Settings → Share anonymous usage data**. In the EEA, the UK and Switzerland, analytics stays off until you agree. Data is kept for at most 25 months.
+**Your choice:** you can turn analytics off at any time with **Settings → Share anonymous usage data**. In the EEA, the UK and Switzerland, analytics stays off until you agree. Analytics events are deleted automatically, at the latest 26 months after they were collected.
 
 See [PostHog's privacy policy](https://posthog.com/privacy).
 
