@@ -1,6 +1,6 @@
 # Privacy Policy for Lanefire
 
-Last updated: December 14, 2026
+Last updated: December 16, 2026
 
 This privacy policy governs your use of the mobile game **Lanefire** (Lanefire: Horde Siege) on iOS and Android, developed by Stanislav Zherebchuk.
 
@@ -25,9 +25,19 @@ In regions where user consent is required (including the EEA, UK, Switzerland, a
 - If you decline personalized ads or decline tracking on iOS, you can still play Lanefire and receive non-personalized ads.
 - Where consent applies, you can reopen and update your choices at any time from **Settings → Privacy settings** inside the game.
 
-## 4. Product Analytics (TelemetryDeck)
+## 4. Product Analytics (PostHog)
 
-Lanefire uses **TelemetryDeck** to understand gameplay balance and app stability. TelemetryDeck receives anonymized app session signals, gameplay run summaries (level, outcome, wave reached, duration, and a random per-run attempt ID), and ad-placement funnel events (such as whether an ad offer was shown or completed). TelemetryDeck does not collect your name, email address, or advertising identifier, and does not track you across other apps. See [TelemetryDeck's Privacy Policy](https://telemetrydeck.com/privacy/).
+Lanefire uses **PostHog** (PostHog Inc., data hosted in the EU, Frankfurt) to understand how players use the game, to balance levels and to judge how ads affect play. PostHog processes this data on our behalf under a data processing agreement.
+
+**What is sent:** app sessions (with a session count and whether you own No Ads), screens viewed in your first three sessions, gameplay run summaries (level, outcome, wave reached, duration, run counters, your loadout's power relative to the level, and a random ID per run), the button you choose on the results screen, and ad funnel events (an ad offer shown, an ad shown, a reward earned). Each event carries the app version, OS version, device model and the build type (test or store).
+
+**Identifier:** a random ID made on your device. It is not your advertising ID, is not linked to your name, email, purchases or the ad provider's data, and is replaced with a new one every 13 months.
+
+**What is not sent:** your name, email, advertising identifier, precise or approximate location (location from your IP address is switched off), screen recordings, or what you type. Analytics data is never shared with advertisers and is not used to track you across other apps or websites.
+
+**Your choice:** you can turn analytics off at any time with **Settings → Share anonymous usage data**. If your App Store or Google Play country is in the EEA, the UK or Switzerland, the game asks you after your first run, and analytics stays off until you agree. Analytics events are deleted automatically, at the latest 26 months after they were collected.
+
+See [PostHog's privacy policy](https://posthog.com/privacy).
 
 ## 5. In-App Purchases
 
